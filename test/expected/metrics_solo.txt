@@ -1,0 +1,86 @@
+Start Period|2004-03-11
+End Period|2014-03-10
+Risk-Free Rate|2.0%
+Time in Market|100.0%
+|
+Cumulative Return|3,736.13%
+CAGR﹪|44.09%
+|
+Sharpe|1.12
+Prob. Sharpe Ratio|99.98%
+Smart Sharpe|1.12
+Sortino|1.7
+Smart Sortino|1.7
+Sortino/√2|1.2
+Smart Sortino/√2|1.2
+Omega|1.22
+|
+Max Drawdown|-60.87%
+Max DD Date|2009-01-20
+Max DD Period Start|2007-12-31
+Max DD Period End|2009-10-20
+Longest DD Days|660
+Volatility (ann.)|36.91%
+Calmar|0.72
+Skew|0.13
+Kurtosis|4.71
+Ulcer Performance Index|181.96
+Risk-Adjusted Return|41.27%
+Risk-Return Ratio|0.07
+|
+Avg. Return|0.17%
+Avg. Win|1.73%
+Avg. Loss|-1.6%
+Win/Loss Ratio|1.08
+Profit Ratio|0.94
+|
+Expected Daily|0.15%
+Expected Monthly|3.06%
+Expected Yearly|39.31%
+Kelly Criterion|10.0%
+Risk of Ruin|0.0%
+Daily Value-at-Risk|-3.65%
+Expected Shortfall (cVaR)|-4.62%
+|
+Max Consecutive Wins|10
+Max Consecutive Losses|7
+Gain/Pain Ratio|0.23
+Gain/Pain (1M)|1.47
+|
+Payoff Ratio|1.08
+Profit Factor|1.23
+Common Sense Ratio|1.35
+CPC Index|0.71
+Tail Ratio|1.09
+Outlier Win Ratio|3.73
+Outlier Loss Ratio|3.59
+|
+MTD|0.89%
+3M|-6.27%
+6M|4.89%
+YTD|-5.37%
+1Y|22.98%
+3Y (ann.)|17.17%
+5Y (ann.)|35.52%
+10Y (ann.)|44.62%
+All-time (ann.)|44.09%
+|
+Best Day|13.9%
+Worst Day|-17.92%
+Best Month|35.23%
+Worst Month|-32.96%
+Best Year|146.9%
+Worst Year|-56.91%
+|
+Avg. Drawdown|-5.04%
+Avg. Drawdown Days|26
+Recovery Factor|7.11
+Ulcer Index|0.21
+Serenity Index|1.09
+|
+Avg. Up Month|9.66%
+Avg. Down Month|-6.93%
+Win Days|53.29%
+Win Month|63.64%
+Win Quarter|68.29%
+Win Year|81.82%

@@ -1,0 +1,10 @@
+fquantstats is a Fortran translation of QuantStats
+(https://github.com/ranaroussi/quantstats), Copyright Ran Aroussi, licensed
+under the Apache License, Version 2.0; a copy is in LICENSE-quantstats.txt.
+
+The translation changes the original: it is rewritten in Fortran, has no
+charts (an HTML table of monthly returns replaces them in the tearsheet), reads
+data from CSV files instead of downloading it, and differs where README.md says.
+The tearsheet's style sheet is adapted from QuantStats' report.html.
+
+The translation itself is distributed under the MIT License (LICENSE).

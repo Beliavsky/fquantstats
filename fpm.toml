@@ -1,0 +1,22 @@
+name = "fquantstats"
+version = "0.1.0"
+license = "MIT"
+author = "fquantstats contributors"
+description = "Portfolio performance metrics and tearsheets in modern Fortran: a translation of quantstats"
+keywords = ["finance", "performance", "risk", "tearsheet"]
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[library]
+source-dir = "src"
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
+
+[dependencies]
+fffn = { path = "../fffn" }

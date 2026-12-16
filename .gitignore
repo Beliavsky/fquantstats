@@ -1,0 +1,8 @@
+build/
+*.mod
+*.o
+*.exe
+tearsheet.html
+metrics.csv
+monthly_returns.csv
+drawdowns.csv
